@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guía del Sótano — The Binding of Isaac: Repentance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Patrick+Hand&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="brand">
+        <img class="brand-sprite pixel-art" data-wiki="Character_Isaac_appearance.png|Transition_Isaac.png" alt="Isaac" />
+        <div>
+          <span class="brand-title">Guía del Sótano</span>
+          <span class="brand-sub">The Binding of Isaac: Repentance</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">MENÚ ☰</button>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li>
+            <a href="#inicio">
+              <img class="pixel-art" data-wiki="Red_Heart.png" alt="" />
+              Inicio
+            </a>
+          </li>
+          <li>
+            <a href="#guia">
+              <img class="pixel-art" data-wiki="Collectible_The_Book_of_Belial_icon.png" data-item-id="34" alt="" />
+              Guía Básica
+            </a>
+          </li>
+          <li>
+            <a href="#personajes">
+              <img class="pixel-art" data-wiki="Character_Isaac_appearance.png" alt="" />
+              Personajes
+            </a>
+          </li>
+          <li>
+            <a href="#bestiario">
+              <img class="pixel-art" data-wiki="Boss_Monstro_ingame.png|Monstro.png" alt="" />
+              Bestiario
+            </a>
+          </li>
+          <li>
+            <a href="#objetos">
+              <img class="pixel-art" data-wiki="Collectible_Brimstone_icon.png" data-item-id="118" alt="" />
+              Objetos
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="inicio" class="room-section room-basement hero-section">
+      <div class="room-bg-photo" data-room-bg="Starting_Room.png|Basement_room.png|Basement.png"></div>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="hero-logo-wrap">
+              <img class="hero-game-logo" id="repentanceLogo" data-wiki="The_Binding_of_Isaac_Repentance_Logo.png|The_Binding_of_Isaac_Repentance_logo.png|Repentance_Logo.png|Title_screen_Repentance.png" alt="The Binding of Isaac: Repentance" />
+            </div>
+
+            <div class="hero-badge">
+              <img class="pixel-art" data-wiki="Collectible_The_D6_icon.png" data-item-id="105" alt="" />
+              GUÍA INTERACTIVA PARA NUEVOS Y VETERANOS
+            </div>
+
+            <h1 class="hero-title">
+              SOBREVIVE AL SÓTANO
+              <span>MANUAL DE SUPERVIVENCIA</span>
+            </h1>
+
+            <p class="hero-lead">
+              ¿Nunca has jugado un <strong>roguelike</strong> o siempre mueres antes de llegar a Mamá? Aquí tienes una guía clara y directa para entender sus reglas, dominar a cada personaje, anticipar los ataques de los jefes y consultar al instante qué hace ese objeto misterioso que encontraste en un pedestal.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#personajes" class="game-btn game-btn-blood">
+                <img class="pixel-art" data-wiki="Character_Azazel_appearance.png" alt="" />
+                Ver Personajes
+              </a>
+              <a href="#bestiario" class="game-btn game-btn-parchment">
+                <img class="pixel-art" data-wiki="Boss_Monstro_ingame.png|Monstro.png" alt="" />
+                Abrir Bestiario
+              </a>
+              <a href="#objetos" class="game-btn game-btn-gold">
+                <img class="pixel-art" data-wiki="Collectible_Sacred_Heart_icon.png" data-item-id="182" alt="" />
+                Buscar Objetos por ID
+              </a>
+            </div>
+
+            <div class="floor-chalk" aria-label="Controles dibujados en el piso del sótano">
+              <div class="chalk-item"><span class="chalk-key">W A S D</span> Moverse</div>
+              <div class="chalk-item"><span class="chalk-key">↑ ↓ ← →</span> Disparar lágrimas</div>
+              <div class="chalk-item"><span class="chalk-key">E</span> Colocar bomba</div>
+              <div class="chalk-item"><span class="chalk-key">ESPACIO</span> Objeto activo</div>
+              <div class="chalk-item"><span class="chalk-key">Q</span> Carta / Píldora</div>
+            </div>
+          </div>
+
+          <aside class="parchment hero-showcase">
+            <div class="hero-showcase-header">
+              <h2>Pedestales del Sótano</h2>
+              <div class="hud-counters">
+                <span><img class="pixel-art" data-wiki="Penny.png|Coin.png" alt="" /> 15</span>
+                <span><img class="pixel-art" data-wiki="Bomb.png" alt="" /> 03</span>
+                <span><img class="pixel-art" data-wiki="Key.png" alt="" /> 02</span>
+              </div>
+            </div>
+
+            <div class="showcase-pedestals" id="heroPedestals"></div>
+
+            <div class="hero-note-footer">
+              <span>Haz clic en un objeto para ver su ficha completa.</span>
+              <button type="button" class="reroll-btn" id="rerollHeroBtn">
+                <img class="pixel-art" data-wiki="Collectible_The_D6_icon.png" data-item-id="105" alt="" />
+                REROLL (D6)
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="guia" class="room-section room-caves">
+      <div class="room-bg-photo" data-room-bg="Caves_room.png|Caves.png|Flooded_Caves_room.png"></div>
+
+      <div class="container">
+        <div class="section-banner">
+          <div class="section-title-group">
+            <div class="section-icon-box">
+              <img class="pixel-art" data-wiki="Collectible_Dead_Sea_Scrolls_icon.png|Collectible_The_Book_of_Belial_icon.png" data-item-id="124" alt="" />
+            </div>
+            <div>
+              <span class="section-kicker">Zona: Las Cuevas</span>
+              <h2 class="section-title">Manual de Supervivencia</h2>
+            </div>
+          </div>
+          <p class="section-desc">
+            Cuatro reglas prácticas que cambian por completo tu forma de jugar desde tu primera partida.
+          </p>
+        </div>
+
+        <div class="guide-grid">
+          <article class="torn-note guide-note">
+            <div class="guide-note-head">
+              <img class="pixel-art" data-wiki="Soul_Heart.png" alt="Corazón de alma" />
+              <h3>Protege tus corazones rojos</h3>
+            </div>
+            <p>
+              El juego no solo consiste en no morir: <strong>recibir daño en corazones rojos</strong> desploma tu probabilidad de abrir una Sala del Diablo o del Ángel al derrotar al jefe del piso.
+            </p>
+            <ul class="guide-list">
+              <li>
+                <img class="pixel-art" data-wiki="Red_Heart.png" alt="Corazón rojo" />
+                <span><strong>Corazones Rojos:</strong> Se rellenan con drops, pero perderlos reduce tu probabilidad de Pacto.</span>
+              </li>
+              <li>
+                <img class="pixel-art" data-wiki="Soul_Heart.png" alt="Corazón de alma" />
+                <span><strong>Corazones de Alma:</strong> Funcionan como escudo temporal. Recibir daño aquí <em>no arruina</em> tu Pacto.</span>
+              </li>
+              <li>
+                <img class="pixel-art" data-wiki="Black_Heart.png" alt="Corazón negro" />
+                <span><strong>Corazones Negros:</strong> Como los de alma, pero al agotarse dañan a todos los enemigos de la sala.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="torn-note guide-note">
+            <div class="guide-note-head">
+              <img class="pixel-art" data-wiki="Devil_Room_Door.png|Collectible_Brimstone_icon.png" data-item-id="118" alt="Pacto" />
+              <h3>Pactos del Diablo vs. Salas del Ángel</h3>
+            </div>
+            <p>
+              A partir del <strong>Piso 2 (Sótano II)</strong>, si terminas sin daño en corazones rojos, aparecerá una puerta especial tras el jefe.
+            </p>
+            <ul class="guide-list">
+              <li>
+                <img class="pixel-art" data-wiki="Collectible_Brimstone_icon.png" data-item-id="118" alt="Brimstone" />
+                <span><strong>Pacto del Diablo:</strong> Intercambias contenedores de vida por daño masivo inmediato (Brimstone, Mom's Knife, Incubus).</span>
+              </li>
+              <li>
+                <img class="pixel-art" data-wiki="Collectible_Sacred_Heart_icon.png" data-item-id="182" alt="Sacred Heart" />
+                <span><strong>Sala del Ángel:</strong> Si ignoras y <em>no entras</em> al primer Pacto del Diablo, el siguiente pacto será 100% de Ángel con objetos gratuitos (Sacred Heart, Godhead).</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="torn-note guide-note">
+            <div class="guide-note-head">
+              <img class="pixel-art" data-wiki="Bomb.png" alt="Bomba" />
+              <h3>Cómo hallar Salas Secretas y Rocas Tintadas</h3>
+            </div>
+            <p>
+              Cada piso esconde recursos extra que marcan la diferencia entre ganar o quedarte sin vida.
+            </p>
+            <ul class="guide-list">
+              <li>
+                <img class="pixel-art" data-wiki="Key.png" alt="Llave" />
+                <span><strong>Sala Secreta normal:</strong> Casi siempre toca al menos <strong>2 o 3 salas</strong> a la vez y sus paredes adyacentes no tienen rocas ni agujeros bloqueando el centro.</span>
+              </li>
+              <li>
+                <img class="pixel-art" data-wiki="Golden_Chest.png|Bomb.png" alt="Cofre" />
+                <span><strong>Rocas Tintadas:</strong> Busca rocas ligeramente más azuladas con una pequeña marca <strong>"X"</strong>. Al explotarlas sueltan Corazones de Alma y llaves.</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="torn-note guide-note">
+            <div class="guide-note-head">
+              <img class="pixel-art" data-wiki="Collectible_Dead_Cat_icon.png" data-item-id="81" alt="Guppy" />
+              <h3>Calidad de Objetos y Transformaciones</h3>
+            </div>
+            <p>
+              En <em>Repentance</em> cada objeto tiene una <strong>Calidad (Q0 a Q4)</strong> y pertenece a conjuntos secretos llamados <em>Transformaciones</em>.
+            </p>
+            <ul class="guide-list">
+              <li>
+                <img class="pixel-art" data-wiki="Collectible_Guppy's_Head_icon.png" data-item-id="145" alt="Cabeza de Guppy" />
+                <span><strong>Transformación Guppy:</strong> Consigue 3 objetos de Guppy (Dead Cat, Guppy's Head, Paw...) para ganar <strong>vuelo</strong> y generar moscas azules con cada golpe.</span>
+              </li>
+              <li>
+                <img class="pixel-art" data-wiki="Collectible_Godhead_icon.png" data-item-id="331" alt="Godhead" />
+                <span><strong>Sinergias:</strong> Dos objetos mediocres combinados pueden romper el juego. Nunca subestimes la combinación de efectos de lágrima.</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="personajes" class="room-section room-cathedral">
+      <div class="room-bg-photo" data-room-bg="Cathedral_room.png|Cathedral.png|Angel_Room.png"></div>
+
+      <div class="container">
+        <div class="section-banner">
+          <div class="section-title-group">
+            <div class="section-icon-box">
+              <img class="pixel-art" data-wiki="Character_Isaac_appearance.png" alt="Isaac" />
+            </div>
+            <div>
+              <span class="section-kicker">Zona: La Catedral</span>
+              <h2 class="section-title">Elenco de Personajes</h2>
+            </div>
+          </div>
+          <p class="section-desc">
+            Selecciona cualquier personaje del pergamino para revisar sus estadísticas reales de <em>Repentance</em>, su equipo inicial y cómo sacarle el máximo provecho.
+          </p>
+        </div>
+
+        <div class="char-layout">
+          <div class="stone-frame char-roster-panel">
+            <div class="roster-heading">~ WHO AM I? ~</div>
+            <div class="char-grid" id="charGrid"></div>
+          </div>
+
+          <article class="parchment char-dossier" id="charDossier" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="bestiario" class="room-section room-depths">
+      <div class="room-bg-photo" data-room-bg="Depths_room.png|Womb_room.png|Boss_Room.png"></div>
+
+      <div class="container">
+        <div class="section-banner">
+          <div class="section-title-group">
+            <div class="section-icon-box">
+              <img class="pixel-art" data-wiki="Boss_Delirium_ingame.png|Boss_Monstro_ingame.png" alt="Jefe" />
+            </div>
+            <div>
+              <span class="section-kicker">Zona: Las Profundidades</span>
+              <h2 class="section-title">Bestiario del Sótano</h2>
+            </div>
+          </div>
+          <p class="section-desc">
+            Busca enemigos comunes, jefes de piso y jefes finales. Haz clic en cualquiera para abrir su ficha de combate con patrones y consejos para esquivarlo.
+          </p>
+        </div>
+
+        <div class="stone-frame filter-toolbar">
+          <div class="search-field">
+            <img class="search-icon-sprite pixel-art" data-wiki="Collectible_The_Inner_Eye_icon.png" data-item-id="2" alt="" />
+            <input type="text" id="bestiarySearch" placeholder="Buscar enemigo o jefe (ej. Monstro, Bloat, Gaper, Hush, Delirium)..." />
+          </div>
+
+          <div class="filter-tabs" id="bestiaryTabs">
+            <button type="button" class="filter-tab active" data-cat="todos">Todos</button>
+            <button type="button" class="filter-tab" data-cat="comun">Enemigos Comunes</button>
+            <button type="button" class="filter-tab" data-cat="jefe">Jefes de Piso</button>
+            <button type="button" class="filter-tab" data-cat="final">Jefes Finales</button>
+          </div>
+
+          <div class="results-meta">
+            <span id="bestiaryCount">Mostrando criaturas...</span>
+            <span>Haz clic en cualquier carta para ver su pantalla de combate</span>
+          </div>
+        </div>
+
+        <div class="bestiary-grid" id="bestiaryGrid"></div>
+      </div>
+    </section>
+
+    <section id="objetos" class="room-section room-treasure">
+      <div class="room-bg-photo" data-room-bg="Treasure_Room.png|Devil_Room.png|Angel_Room.png"></div>
+
+      <div class="container">
+        <div class="section-banner">
+          <div class="section-title-group">
+            <div class="section-icon-box">
+              <img class="pixel-art" data-wiki="Collectible_Godhead_icon.png" data-item-id="331" alt="Godhead" />
+            </div>
+            <div>
+              <span class="section-kicker">Zona: Sala del Tesoro</span>
+              <h2 class="section-title">Buscador de Objetos</h2>
+            </div>
+          </div>
+          <p class="section-desc">
+            Encuentra cualquier ítem por su nombre (en inglés o español) o directamente por su <strong>ID oficial</strong> (por ejemplo: <code>118</code>, <code>#182</code>, <code>562</code> o <code>689</code>).
+          </p>
+        </div>
+
+        <div class="stone-frame filter-toolbar">
+          <div class="search-field">
+            <img class="search-icon-sprite pixel-art" data-wiki="Collectible_Spindown_Dice_icon.png|Collectible_The_D6_icon.png" data-item-id="723" alt="" />
+            <input type="text" id="itemSearch" placeholder="Escribe un nombre o ID oficial (ej. Brimstone, 118, D6, 105, Rock Bottom, 562)..." />
+          </div>
+
+          <div class="filter-tabs" id="itemTypeTabs">
+            <button type="button" class="filter-tab active" data-type="todos">Todos</button>
+            <button type="button" class="filter-tab" data-type="Pasivo">Pasivos</button>
+            <button type="button" class="filter-tab" data-type="Activo">Activos</button>
+          </div>
+
+          <select class="filter-select" id="itemQualitySelect" aria-label="Filtrar por calidad">
+            <option value="todas">Calidad: Todas</option>
+            <option value="4">Calidad 4 (Élite)</option>
+            <option value="3">Calidad 3 (Alta)</option>
+            <option value="2">Calidad 2 (Media)</option>
+            <option value="1">Calidad 1 (Situacional)</option>
+          </select>
+
+          <select class="filter-select" id="itemPoolSelect" aria-label="Filtrar por pool">
+            <option value="todos">Sala / Pool: Todos</option>
+            <option value="Sala del Tesoro">Sala del Tesoro</option>
+            <option value="Pacto del Diablo">Pacto del Diablo</option>
+            <option value="Sala del Ángel">Sala del Ángel</option>
+            <option value="Sala Secreta">Sala Secreta</option>
+            <option value="Jefe">Sala de Jefe</option>
+            <option value="Tienda">Tienda</option>
+          </select>
+
+          <div class="results-meta">
+            <span id="itemCount">Mostrando objetos...</span>
+            <span>Tip: puedes escribir con o sin # (ej. 118 o #118)</span>
+          </div>
+        </div>
+
+        <div class="items-grid" id="itemsGrid"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="modal-overlay" id="detailModal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="parchment modal-box" id="modalBox">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Cerrar ventana">✕</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img class="pixel-art" data-wiki="Character_Isaac_appearance.png" alt="Isaac" />
+        Guía del Sótano
+      </div>
+      <p class="footer-note">
+        Guía académica e informativa dedicada a The Binding of Isaac: Repentance. Sprites y referencias utilizadas con fines educativos.
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

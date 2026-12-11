@@ -1,0 +1,30 @@
+1. Quiero crear una página web sobre The Binding of Isaac: Repentance que sirva como una guía interactiva para jugadores nuevos y veteranos. No quiero que parezca una página corporativa moderna, sino que se sienta como estar dentro del juego: usa tonos oscuros de madera y piedra, tarjetas que parezcan hojas de pergamino o notas pegadas con cinta y tipografías estilo pixel art y letra escrita a mano.
+
+2. En la parte superior coloca una barra de navegación fija con los enlaces principales (Inicio, Guía Básica, Personajes, Bestiario y Objetos). Del lado izquierdo pon una imagen estática de Isaac junto con el título "Guía del Sótano" y el subtítulo del juego.
+
+3. Para la sección de inicio quiero que aparezca el logo oficial de The Binding of Isaac: Repentance, un título llamativo que diga "Sobrevive al Sótano", una explicación breve de qué trata la guía, botones de acceso rápido a las secciones y un recordatorio visual en el piso con los controles básicos del juego (WASD, flechas, bombas y objeto activo).
+
+4. A la derecha del inicio diseña un cuadro tipo pergamino llamado "Pedestales del Sótano" que muestre tres objetos icónicos flotando sobre sus pedestales de piedra: Brimstone (#118), Sacred Heart (#182) y Rock Bottom (#562). Agrega un botón con el dado D6 que permita hacer "reroll" para cambiar dos de los objetos al azar y que al dar clic en cualquiera se abra su información.
+
+5. Cada sección de la página debe verse como un piso o habitación distinta del juego. Haz que el inicio parezca el Sótano con paredes de madera, la guía básica parezca Las Cuevas, los personajes tengan el ambiente azulado de La Catedral, el bestiario tenga tonos rojizos de Las Profundidades y los objetos se vean como una Sala del Tesoro dorada.
+
+6. Crea la sección "Manual de Supervivencia" dividida en cuatro notas de papel con reglas clave del juego: cómo proteger los corazones rojos para no perder los pactos, la diferencia entre Pactos del Diablo y Salas del Ángel, cómo encontrar Salas Secretas y rocas tintadas con X, y cómo funcionan las calidades y transformaciones como Guppy.
+
+7. Para la sección "Elenco de Personajes" necesito un selector interactivo estilo "Who Am I?" con los 14 personajes principales (desde Isaac, Magdalene, Cain y Azazel hasta The Lost, Lilith, Keeper y The Forgotten). Al hacer clic en cada uno, debe actualizarse su ficha a la derecha.
+
+8. Dentro de la ficha de cada personaje muestra su retrato, dificultad, sus corazones iniciales reales (corazones rojos, de alma, negros, de hueso o monedas en el caso de Keeper), barras visuales con sus estadísticas base de Repentance, sus objetos iniciales clicables y tres consejos prácticos para ganar partidas con él.
+
+9. Desarrolla la sección "Bestiario del Sótano" donde se puedan consultar tanto enemigos comunes (Gaper, Host, Clotty, Trite, Bony) como jefes de piso (Monstro, The Haunt, The Bloat, Mom) y jefes finales (It Lives, Isaac, Satan, Hush, Mother, Delirium y The Beast).
+
+10. Agrega al bestiario una barra de búsqueda por nombre o piso y pestañas para filtrar entre Todos, Enemigos Comunes, Jefes de Piso y Jefes Finales. Cada tarjeta debe mostrar su imagen, puntos de vida y nivel de peligro con estrellas.
+
+11. Haz que al dar clic en cualquier enemigo o jefe del bestiario se abra una ventana emergente estilo pantalla de combate ("Isaac vs. Jefe") donde se explique su comportamiento, sus patrones de ataque y una estrategia clara para derrotarlo sin recibir daño.
+
+12. Construye la sección "Buscador de Objetos" con una colección de los ítems más importantes de Repentance flotando sobre pedestales, mostrando su número de ID oficial, su nivel de calidad (Q1 a Q4), su frase característica del juego y en qué salas aparece.
+
+13. El buscador de objetos debe permitir encontrar ítems escribiendo su nombre en inglés o español, o escribiendo directamente su número de ID (con o sin el símbolo #, por ejemplo 118 o 562, que es muy útil cuando usas el Spindown Dice). Añade también filtros por tipo (Pasivo o Activo), por calidad y por sala.
+
+14. Al seleccionar cualquier objeto debe abrirse una ventana detallada con su animación flotando en el pedestal, los cambios que hace en las estadísticas marcados con etiquetas de colores (mejoras en verde, penalizaciones en rojo y efectos especiales en dorado), sus mejores sinergias y un consejo de uso.
+
+15. Asegúrate de que toda la página se adapte bien tanto en computadora como en celular (con un menú desplegable en pantallas pequeñas) y que el código quede bien organizado en archivos separados de HTML, CSS y JavaScript.
+```eof
